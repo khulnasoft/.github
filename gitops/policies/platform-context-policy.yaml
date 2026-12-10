@@ -3,7 +3,7 @@ name: "platform_context"
 description: "Defines the context for the GitOps platform, driving GitOps-specific policies."
 
 # Ownership (Add a valid owner if applicable)
-owner: "your-team-name"  # Replace with an actual owner
+owner: "devops-team"  # Set to the actual responsible team
 
 # Resource Scope
 resource: "repository"
@@ -17,5 +17,6 @@ configuration:
     active: true
 
 # Event Handling (Define actions for failures and successes)
-onFailure: "log_and_notify"  # Replace with actual failure handling action
-onSuccess: "proceed"         # Replace with actual success handling action
+# Valid options for onFailure: "log", "notify", "rollback", "abort"
+# Valid options for onSuccess: "continue", "notify", "audit", etc.
+onSuccess: "continue"        # Action to take on success (e.g., continue, notify, audit)

@@ -13,7 +13,7 @@ To report a security vulnerability, please email [security@khulnasoft.com](mailt
 
 ## Response Process
 
-We will respond to your report within [insert time frame, e.g., 48 hours]. Once we have reviewed the issue, we will coordinate with you to determine the appropriate course of action. This may include a fix, patch, or further clarification.
+We will respond to your report within 48 hours. Once we have reviewed the issue, we will coordinate with you to determine the appropriate course of action. This may include a fix, patch, or further clarification.
 
 We aim to resolve reported vulnerabilities as quickly as possible and will release a patch or update if necessary. We will also communicate with affected users regarding mitigation steps.
 
@@ -21,7 +21,9 @@ We aim to resolve reported vulnerabilities as quickly as possible and will relea
 
 We support security patches for the following versions of this repository:
 
-- [Insert supported versions or branches here]
+- main
+- v1.0.x
+- v1.1.x
 
 Please make sure you are using a supported version to ensure you receive timely updates and patches.
 

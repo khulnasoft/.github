@@ -1,0 +1,20 @@
+name: Contributor License Agreement Policy
+description: CLA policy file
+
+resource: repository
+where: []
+
+configuration:
+  cla:
+    content: https://raw.githubusercontent.com/khulnasoft/.github/main/CLA/khulnasoft.yml
+    minimalChangeRequired:
+      files: 2
+      codeLines: 16
+    bypassOrgs:
+      - khulnasoft
+    bypassUsers:
+      - khulnasoft
+    signRepos:
+      - repoName: .github
+        fileName: approvedBots.csv
+        companyName: khulnasoft

@@ -1,0 +1,18 @@
+# Supported Syntax
+# Filters support the .equals method for consistency.
+# If .startsWith or other methods are supported by the policy engine, document their usage here or in a README.
+
+# Metadata
+name: "Pull Request Quantifier"
+description: "Quantifies pull requests based on repository rules."
+
+filters:
+  - repository.name.equals("PullRequestQuantifier")
+  - repository.name.equals("GitOps")
+  # To match repositories starting with 'GitOps.', use .equals or document .startsWith usage if supported by the policy engine.
+  # Example of consistent usage (if .startsWith is supported and documented):
+  # - repository.name.startsWith("GitOps.")
+
+configuration:
+  pullRequestQuantifier:
+    enabled: true

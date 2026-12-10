@@ -1,5 +1,5 @@
-name: "Repo Visibility Policy"
-description: "Ensures repository visibility follows organization standards."
+name: Repo Visibility Policy
+description: Ensures repository visibility follows organization standards.
 
 resource: "repository"
 
