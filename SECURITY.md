@@ -22,8 +22,6 @@ We aim to resolve reported vulnerabilities as quickly as possible and will relea
 We support security patches for the following versions of this repository:
 
 - main
-- v1.0.x
-- v1.1.x
 
 Please make sure you are using a supported version to ensure you receive timely updates and patches.
 

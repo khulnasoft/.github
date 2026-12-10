@@ -20,3 +20,4 @@ configuration:
 # Valid options for onFailure: "log", "notify", "rollback", "abort"
 # Valid options for onSuccess: "continue", "notify", "audit", etc.
 onSuccess: "continue"        # Action to take on success (e.g., continue, notify, audit)
+onFailure: "log"            # Action to take on failure (e.g., log, notify, rollback, abort)

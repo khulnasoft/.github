@@ -6,7 +6,8 @@
 name: "Pull Request Quantifier"
 description: "Quantifies pull requests based on repository rules."
 
-filters:
+resource: "repository"
+where:
   - repository.name.equals("PullRequestQuantifier")
   - repository.name.equals("GitOps")
   # To match repositories starting with 'GitOps.', use .equals or document .startsWith usage if supported by the policy engine.
